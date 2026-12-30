@@ -1,5 +1,5 @@
 ---
-title: {{title}}
+title: "{{title}}"
 type: project
 status: active
 tags: [project]
